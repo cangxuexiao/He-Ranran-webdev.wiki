@@ -2,6 +2,7 @@ Web Development
 Project Description
 
 1.Provide a 300 to 500 word description of your project
+
     For our web development project, we want to design a food delivery system based on the current restaurant database
 from Yelp api. This delivery system will contain three users: Restaurant, Customer and Delivery Man. After customer send
 an order to restaurant, delivery man will start the delivering process when the order is ready to pick up. Only customers
@@ -12,9 +13,11 @@ they selected. To order dashes, they are able to add dashes into cart and edit t
     Delivery men are able to see orders posted by restaurants in a certain range and decide which order to pick up. While picking up the order, delivery men are able to update their status as On the way”; After the delivery, delivery men are able to update their status as “Delivered”.
 
 2.Include a problem statement
+
 For this project we will design a food delivery system to enable users order dash remotely on the phone or on the computer. People used to order dashes delivery by phone with the paper manu got from advertisement. However it’s inconvenient because users have no idea of some important information like operating hours, the best dashes produced from the restaurant and the pricing. Using our system will provide users all the information they need to order a delivery as well as a range of choices of the restaurants based on the user’s location.
 
 3.Describe at least 3 potential domain objects
+
 Ordering dishes with selected restaurants.
 Rank the dish and the restaurant.
 Track orders’ geometry location to see how long will the dishes be delivered.
