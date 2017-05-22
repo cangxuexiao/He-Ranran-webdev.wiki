@@ -2,7 +2,6 @@ Web Development
 Project Description
 
 1.Provide a 300 to 500 word description of your project
-
     For our web development project, we want to design a food delivery system based on the current restaurant database
 from Yelp api. This delivery system will contain three users: Restaurant, Customer and Delivery Man. After customer send
 an order to restaurant, delivery man will start the delivering process when the order is ready to pick up. Only customers
