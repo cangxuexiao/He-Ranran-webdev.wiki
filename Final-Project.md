@@ -1,1 +1,1 @@
-Xingyao Wu, Huisiyu Yu and me collaborated on https://github.com/gurge3/RollingFoodDeliverySystem 
+Xingyao Wu, Huisiyu Yu and I collaborated on https://github.com/gurge3/RollingFoodDeliverySystem 
